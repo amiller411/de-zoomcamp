@@ -1,8 +1,11 @@
-*.ipynb_checkpoints
+**/.ipynb_checkpoints
+
 week1/docker_sql/ny_taxi_data_postgres_data/
-*/yellow_tripdata_2021-01.csv
-/home/andrew/workspace/de-zoomcamp/week1/docker_sql/output.csv
-/home/andrew/workspace/de-zoomcamp/week1/docker_sql/output.csv.gz
+
+weeek1/docker_sql/yellow_tripdata_2021-01.csv
+week1/docker_sql/output.csv
+week1/docker_sql/output.csv.gz
+
 
 # Python
 __pycache__/
