@@ -1,0 +1,30 @@
+*.ipynb_checkpoints
+week1/docker_sql/ny_taxi_data_postgres_data/
+*/yellow_tripdata_2021-01.csv
+/home/andrew/workspace/de-zoomcamp/week1/docker_sql/output.csv
+/home/andrew/workspace/de-zoomcamp/week1/docker_sql/output.csv.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data (CSV, parquet, dumps)
+*.parquet
+*.feather
+*.db
+*.sqlite*
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.gz
+*.zip
+
+# Docker
+*.log
+*.pid
+docker-compose.override.yml
+EOF
